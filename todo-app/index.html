@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>To-Do List</h1>
+
+  <input type="text" id="taskInput" placeholder="Enter new task">
+  <input type="date" id="dueDate">
+  <select id="priority">
+    <option value="High">High</option>
+    <option value="Medium" selected>Medium</option>
+    <option value="Low">Low</option>
+  </select>
+  <button id="addTask">Add Task</button>
+
+  <input type="text" id="searchTask" placeholder="Search tasks...">
+  <select id="filterPriority">
+    <option value="All">All</option>
+    <option value="High">High</option>
+    <option value="Medium">Medium</option>
+    <option value="Low">Low</option>
+  </select>
+
+  <ul id="taskList"></ul>
+
+  <div>
+    Total Tasks: <span id="totalTasks">0</span> |
+    Completed: <span id="completedTasks">0</span> |
+    Progress: <span id="progress">0%</span>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
